@@ -12,8 +12,7 @@
 
 ## Ontwerpen✒️
 
-Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een logo, patronen en een simpele chatbot (box).
-
+Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een logo, patronen en een simpele chatbot (box) met de kleur van de huisstijl van de opdrachtgever.
 ## Bouwen 🖱️
 
 ## Integreren ⚙️
