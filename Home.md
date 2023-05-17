@@ -6,3 +6,12 @@
 ### Definitions of done ✅
 
 *  De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.
+
+
+## Vini Mini Chatroom 👩🏾‍💻
+
+## Ontwerpen✒️
+
+## Bouwen 🖱️
+
+## Integreren ⚙️
