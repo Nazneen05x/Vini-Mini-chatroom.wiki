@@ -13,6 +13,10 @@
 ## Ontwerpen✒️
 
 Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een logo, patronen en een simpele chatbot (box) met de kleur van de huisstijl van de opdrachtgever.
+
+![image](https://github.com/Nazneen05x/Vini-Mini-chatroom/assets/112861261/f43bddd7-abaf-49a8-a83e-07f4b40a5950)
+
+
 ## Bouwen 🖱️
 
 ## Integreren ⚙️
