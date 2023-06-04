@@ -5,7 +5,7 @@
 
 ### Definitions of done ✅
 
-*  De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.
+*  De chatroom staat live en is opgemaakt naar de huisstijl van een opdrachtgever.✔️
 
 
 ## Vini Mini Chatroom 👩🏾‍💻
@@ -20,3 +20,7 @@ Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een 
 ## Bouwen 🖱️
 
 ## Integreren ⚙️
+
+Ik heb adaptable.io gebruikt om de chatroom live te zetten.
+
+> Bekijk hier de chatroom: https://vini-mini-chatroom.adaptable.app/
