@@ -21,6 +21,78 @@ Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een 
 
 ### Gebruikersnaam 👥
 
+## Html
+
+         <form>
+
+
+          <label class="gebruikersnaamtitle" for="Gebruikersnaam">Gebruikersnaam</label>
+          <input id="Gebruikersnaam" class="Gebruikersnaamtekstvak" type="text" placeholder="type hier uw naam" autocomplete="off" required />
+
+
+          <label class="gebruikersbericht" for="Bericht">Bericht</label>
+          <input id="Bericht" type="text" name="tekst" placeholder="type hier..." autocomplete="off" />
+
+
+          <!-- <input type="text" autocomplete="off" /> -->
+          <button><span>Send</span></button>
+        </form>
+
+## Javascript      
+
+let Gebruikersnaam = document.querySelector('#Gebruikersnaam')
+let Bericht = document.querySelector('#Bericht')
+
+
+
+
+
+
+
+
+
+
+// Luister naar het submit event
+document.querySelector('form').addEventListener('submit', (event) => {
+  event.preventDefault()
+
+
+  // Als er überhaupt iets getypt is
+  
+if (input.value) {
+    // Stuur het bericht naar de server
+    // Roelie heeft mij geholpen om gebruiersnaam meesturen in de chat.
+
+    ioServer.emit('message',{ 
+      Gebruikersnaam: Gebruikersnaam.value,
+      Bericht: Bericht.value
+    })
+
+
+    // Leeg het form field
+    Bericht.value = ''
+  }
+})
+
+
+
+
+
+
+
+
+// Luister naar berichten van de server
+
+ioServer.on('message', (message) => {
+  addMessage(`${message.Gebruikersnaam}: ${message.Bericht}`)
+
+
+})
+
+
+
+
+
 ## Integreren ⚙️
 
 Ik heb adaptable.io gebruikt om de chatroom live te zetten.
