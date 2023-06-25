@@ -19,6 +19,8 @@ Ik ben begonnen met het schetsen van een simpele ontwerp. Het ontwerp bevat een 
 
 ## Bouwen 🖱️
 
+### Gebruikersnaam 👥
+
 ## Integreren ⚙️
 
 Ik heb adaptable.io gebruikt om de chatroom live te zetten.
